@@ -1,0 +1,52 @@
+[
+ {
+  "id": "h01",
+  "text": "t1",
+  "condition": "char0.4"
+ },
+ {
+  "id": "h02",
+  "text": "t1",
+  "condition": "word0.4"
+ },
+ {
+  "id": "h03",
+  "text": "t1",
+  "condition": "char0.2"
+ },
+ {
+  "id": "h04",
+  "text": "t4",
+  "condition": "word0.4"
+ },
+ {
+  "id": "h05",
+  "text": "t2",
+  "condition": "char0.4"
+ },
+ {
+  "id": "h06",
+  "text": "t2",
+  "condition": "char0.2"
+ },
+ {
+  "id": "h07",
+  "text": "t4",
+  "condition": "word0.2"
+ },
+ {
+  "id": "h08",
+  "text": "t2",
+  "condition": "none"
+ },
+ {
+  "id": "h09",
+  "text": "t2",
+  "condition": "word0.2"
+ },
+ {
+  "id": "h10",
+  "text": "t3",
+  "condition": "none"
+ }
+]
