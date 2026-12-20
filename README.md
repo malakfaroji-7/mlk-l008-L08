@@ -79,9 +79,35 @@ python3 ab_test.py                   # results/ab.md
 ```
 כל הקריאות נשמרות ב-[`runs/log-A.jsonl`](runs/log-A.jsonl) וב-[`runs/log-B.jsonl`](runs/log-B.jsonl), והכשלונות ב-[`runs/errors-B.log`](runs/errors-B.log).
 
+## צילומי מסך (נקודות בקרה)
+
+### שלב 4: שלוש קריאות נפרדות לסוכני המשנה
+קטע מתוך התמלילים של סשן Claude Code: ‏translator-fr ← translator-he ← translator-en, כל אחד קיבל רק את התרגום הקודם.
+
+![שלב 4: קריאות סוכני המשנה](screenshots/step04-subagents.png)
+
+### שלב 4: הקובץ `runs/t1-loop.md`
+![שלב 4: t1-loop.md, חלק 1](screenshots/step04-t1-loop-1.png)
+![שלב 4: t1-loop.md, חלק 2](screenshots/step04-t1-loop-2.png)
+
+### שלב 6: ‏judge_tools.py על ORIG מול R3
+Levenshtein ‏0.76 (גבוה) מול קוסינוס 0.68 (נמוך): המשמעות התהפכה למרות שהאותיות דומות.
+
+![שלב 6: judge_tools](screenshots/step06-judge-tools.png)
+
+### שלב 9: איכות מול רעש
+![שלב 9: גרף הרעש](screenshots/step09-noise-plot.png)
+
+### שלב 10: מטריצות בלבול מול התיוג האנושי
+![שלב 10: מטריצות בלבול](screenshots/step10-confusion.png)
+![שלב 10: טבלת התוצאות](screenshots/step10-confusion-table.png)
+
+### שלב 11: מבחן A/B
+![שלב 11: ab.md](screenshots/step11-ab-test.png)
+
 ## קבצים נוספים
 - [`evals.md`](evals.md): סיכום באנגלית, כולל ביקורת טוקנים ועלות
 - [`runs/human-key.json`](runs/human-key.json): מפתח התיוג העיוור (מה כל שורה ב-`human.csv`)
 - [`runs/log-B-replaced.jsonl`](runs/log-B-replaced.jsonl): קריאת שופט אחת שהוחלפה כי הכלי נתקע
 - [`results/judge_test/`](results/judge_test): משפטי הבדיקה ORIG, R1 ו-R3 ובדיקת השופט
-- [`screenshots/TODO.md`](screenshots/TODO.md): רשימת צילומי המסך שעוד צריך לצלם לנקודות הבקרה
+- [`screenshots/TODO.md`](screenshots/TODO.md): רשימת צילומי המסך ומה כל אחד מראה

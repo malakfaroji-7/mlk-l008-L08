@@ -1,15 +1,19 @@
-# Screenshots still needed
+# Screenshots
 
-None of these screenshots exist yet. They have to be captured by hand: on a Mac, Cmd+Shift+4, then save into this folder.
+All screenshots were captured by hand from the real files and outputs, then checked before being added. All of them are shown in the main [README](../README.md#צילומי-מסך-נקודות-בקרה).
 
-| # | File name | Step | What it must show | How to get it |
-|---|---|---|---|---|
-| 1 | `step04-subagents.png` | 4 | Three separate subagent calls: translator-fr, then translator-he, then translator-en | Screenshot of the Claude Code session where the three agents ran |
-| 2 | `step04-t1-loop.png` | 4 | `runs/t1-loop.md` open, with the versions and the differences table | Open the file in an editor |
-| 3 | `step06-judge-tools.png` | 6 | ORIG vs R3: Levenshtein 0.76 is higher than R1's 0.73, but cosine 0.68 is lower than R1's 0.98 | `uv run judge_tools.py results/judge_test/ORIG.txt results/judge_test/R3.txt` |
-| 4 | `step09-noise-plot.png` | 9 | `results/noise-A.png` open | Open it in Preview |
-| 5 | `step10-confusion.png` | 10 | `results/confusion.png` and `results/confusion.md` | Open both files |
-| 6 | `step11-ab-test.png` | 11 | `results/ab.md` showing H0, the p-values and the conclusion | Open the file |
-| 7 | `step12-readme.png` (optional) | 12 | `README.md` or `evals.md` | Open the file |
+| Status | File | Step | What it shows |
+|---|---|---|---|
+| ✅ | `step04-subagents.png` | 4 | The three separate subagent calls (translator-fr, then he, then en), excerpted from the Claude Code session transcripts |
+| ✅ | `step04-t1-loop-1.png` | 4 | `runs/t1-loop.md`, top: original, French, Hebrew, blind and same-session English |
+| ✅ | `step04-t1-loop-2.png` | 4 | `runs/t1-loop.md`, bottom: differences table and takeaway |
+| ✅ | `step06-judge-tools.png` | 6 | `judge_tools.py` on ORIG vs R3: Levenshtein 0.7595, cosine 0.6845 |
+| ✅ | `step09-noise-plot.png` | 9 | `results/noise-A.png`: character and word noise panels |
+| ✅ | `step10-confusion.png` | 10 | `results/confusion.png`: LLM judge and cosine ≥ 0.85 vs human labels |
+| ✅ | `step10-confusion-table.png` | 10 | `results/confusion.md`: matrices with accuracy, precision, recall, F1 and κ |
+| ✅ | `step11-ab-test.png` | 11 | `results/ab.md`: H0, p-values, effect sizes and conclusion |
+| optional | `step12-readme.png` | 12 | `README.md` or `evals.md` (not taken) |
 
-When a screenshot is added, tick it here: change its row number to ✅.
+Notes:
+- The step 4 screenshots show "Edited" in the TextEdit title bar because of an accidental space typed while viewing. The files' content in the screenshots is correct. `runs/t1-loop.md` itself was restored to its committed version.
+- `step06-judge-tools.png` was captured from the Claude Code session's display of the real local run. The values are the actual output of `judge_tools.py`.
